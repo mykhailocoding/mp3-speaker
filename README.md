@@ -6,7 +6,7 @@ A lightweight **Embedded C System** built on the **ESP32** using **ESP-IDF**. It
 
 | Breadboard Setup | Serial Terminal Interface |
 | :---: | :---: |
-| <img src="hardware_setup.jpg" width="600" alt="Hardware Setup" /> | <img src="terminal_menu.png" width="200" alt="Terminal Interface 1" /><br><br><img src="terminal_menu2.png" width="200" alt="Terminal Interface 2" /> |
+| <img src="images/hardware_setup.jpg" width="600" alt="Hardware Setup" /> | <img src="images/terminal_menu.png" width="200" alt="Terminal Interface 1" /><br><br><img src="images/terminal_menu2.png" width="200" alt="Terminal Interface 2" /> |
 
 ### Personal Impression
 As the main thing I can say that as it is about hardware you have to test a lot of different things. It is like going up the stairs: first I tested sd card writing a test file into it, then the speaker with a single 440hz tone, then tried playing a single track. In that way it is much easier to understand where the problem is. On the software side I really like the feature that automatically finds the tracks.
